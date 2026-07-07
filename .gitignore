@@ -1,0 +1,51 @@
+build/
+install/
+log/
+
+*.pyc
+__pycache__/
+
+.vscode/
+
+.idea/
+
+*.swp
+
+*.db
+
+*.bag
+
+*.bag.active
+
+*.so
+
+*.o
+
+*.a
+
+*.obj
+
+*.exe
+
+*.dll
+
+*.DS_Store
+
+# ROS2
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# YOLO
+runs/
+*.pt
+
+# Linux
+.DS_Store
