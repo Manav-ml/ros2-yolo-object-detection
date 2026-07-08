@@ -55,6 +55,49 @@ This project was developed to learn how perception systems are built for robotic
 ✔ Modular ROS2 package structure
 
 ---
+---
+
+# 📸 Project Gallery
+
+## 🖥️ YOLOv8 Object Detection
+
+> Real-time object detection running through ROS2 using a USB webcam.
+
+<p align="center">
+  <img src="images/yolo_detection.png" width="800">
+</p>
+
+---
+
+## 🎥 Live Camera Feed
+
+> Webcam image published using the ROS2 `v4l2_camera` package.
+
+<p align="center">
+  <img src="images/webcam_feed.png" width="800">
+</p>
+
+---
+
+## 🧠 YOLO Detection Node
+
+> Terminal showing the YOLO detector node successfully running.
+
+<p align="center">
+  <img src="images/terminal_output.png" width="800">
+</p>
+
+---
+
+## 🔗 ROS2 Communication Graph
+
+> Communication between ROS2 nodes and topics.
+
+<p align="center">
+  <img src="images/ros2_graph.png" width="800">
+</p>
+
+---
 
 # Workspace Structure
 
